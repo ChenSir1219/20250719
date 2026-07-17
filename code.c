@@ -1,6 +1,9 @@
 #include <stdio.h>
 
 int main(){
-	printf("上传成功");
+
+	printf();
+	printf("hello world");
+	printf("nihao");
 
 }
